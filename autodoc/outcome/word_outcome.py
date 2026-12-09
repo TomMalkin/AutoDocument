@@ -3,7 +3,7 @@
 from pathlib import Path
 from typing import Optional
 
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from loguru import logger
 
 from autodoc.data.tables import Outcome
