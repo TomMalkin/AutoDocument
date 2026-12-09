@@ -5,7 +5,7 @@ from typing import Optional, Tuple
 
 import requests
 from docx.shared import Cm, Inches, Length, Mm
-from docxtpl import DocxTemplate, InlineImage
+from docform import DocxTemplate, InlineImage
 from loguru import logger
 from PIL import Image, ImageOps
 

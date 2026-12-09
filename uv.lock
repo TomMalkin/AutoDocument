@@ -179,8 +179,8 @@ dependencies = [
     { name = "alembic" },
     { name = "boto3" },
     { name = "cryptography" },
+    { name = "docform" },
     { name = "docx-mailmerge" },
-    { name = "docxtpl" },
     { name = "dramatiq", extra = ["redis", "watch"] },
     { name = "dramatiq-workflow" },
     { name = "dropbox" },
@@ -229,8 +229,8 @@ requires-dist = [
     { name = "alembic", specifier = ">=1.16.4" },
     { name = "boto3", specifier = ">=1.34" },
     { name = "cryptography", specifier = ">=43" },
+    { name = "docform", specifier = ">=1.1.0" },
     { name = "docx-mailmerge", specifier = ">=0.5.0" },
-    { name = "docxtpl", specifier = ">=0.20" },
     { name = "dramatiq", extras = ["redis", "watch"], specifier = ">=1.18.0" },
     { name = "dramatiq-workflow", specifier = ">=0.3.0" },
     { name = "dropbox", specifier = ">=12.0.2" },
@@ -578,6 +578,20 @@ wheels = [
 ]
 
 [[package]]
+name = "docform"
+version = "1.1.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "jinja2" },
+    { name = "lxml" },
+    { name = "python-docx" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/f1/0a/9a007f584994ef2e3c45de8578092ad4f4674628a305d8258c7383393bb4/docform-1.1.0.tar.gz", hash = "sha256:5f0e00bb3a61aa7d1cbad6b5269b1b2ddbc80e2d7eb90e2c0e9f38ed73a495c8", size = 2139376, upload-time = "2026-12-06T01:30:48.351Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/ba/e0/f50997f5737256549909f248fedeac11fde2a2d244c60c1e343cbcd36e67/docform-1.1.0-py3-none-any.whl", hash = "sha256:8dd081d42847611dfb5f59e6e28daa44cf85a0589713848085ee1fdd22c053b9", size = 41406, upload-time = "2026-12-06T01:30:46.724Z" },
+]
+
+[[package]]
 name = "docstring-parser"
 version = "0.18.0"
 source = { registry = "https://pypi.org/simple" }
@@ -596,20 +610,6 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/c1/1a/c9290ea9c565cdcf504a2b2e400dfaebe27a64141f87101a6508becef52e/docx-mailmerge-0.5.0.tar.gz", hash = "sha256:6fbe353bd2f87dc6621d9add7bd04896181a469cc543502f1acc0c2444fd632a", size = 7538, upload-time = "2019-10-09T18:54:11.531Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/8f/e7/5dd76f3e1023535e114f45cfab39af7ab716c6f0b29600ee52dff9cc4161/docx_mailmerge-0.5.0-py2.py3-none-any.whl", hash = "sha256:0c9d8a0e9230ec337d7e43014280fe6c0b7773adadbfe5f1d9f764d37f072137", size = 9163, upload-time = "2019-10-09T18:54:13.689Z" },
-]
-
-[[package]]
-name = "docxtpl"
-version = "0.20.2"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "jinja2" },
-    { name = "lxml" },
-    { name = "python-docx" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/b2/b4/4435f3fcb1357ec441079c4af1dda3ea926fad6dcead4aed2d93b369944e/docxtpl-0.20.2.tar.gz", hash = "sha256:eddf3350d70b4d123208e801d585bcb313d21044a377a14f75a66d0965841de1", size = 17890, upload-time = "2025-11-13T12:47:15.943Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/a4/ad/e07939d8e020e513d3860400413ba1e0e06102c469639b440d921337efef/docxtpl-0.20.2-py3-none-any.whl", hash = "sha256:626d5c570a46a62b2ca73b4d08f1c240fa031a5bc45371e1466a4fe184923d10", size = 17881, upload-time = "2025-11-13T12:47:13.704Z" },
 ]
 
 [[package]]
